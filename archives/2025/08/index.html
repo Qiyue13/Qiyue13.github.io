@@ -29,7 +29,6 @@
   <!-- Custom Files headBegin end-->
   <link rel="preload" href="/css/style.css" as="style">
   <link rel="preload" href="https://unpkg.com/volantis-static@0.0.1660614606622/media/fonts/VarelaRound/VarelaRound-Regular.ttf" as="font" type="font/ttf" crossorigin="anonymous">
-<link rel="preload" href="/fonts/LXGWWenKai-Regular.ttf" as="font" type="font/ttf" crossorigin="anonymous">
 
   <!-- feed -->
       <link rel="alternate" href="/atom.xml" title="蓝色的潟湖" type="application/atom+xml">
@@ -1831,8 +1830,9 @@ ul.list-v >li>a:hover {
 }
 
   </style>
-  <link rel="stylesheet" href="/css/style.css" media="print" onload="this.media='all';this.onload=null">
-  <noscript><link rel="stylesheet" href="/css/style.css"></noscript>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/comic.css?v=2">
+  <link rel="stylesheet" href="/css/notebook-archive.css?v=3">
     <script>
       let userColorScheme=localStorage.getItem("color-scheme")
       if(userColorScheme){
@@ -2405,852 +2405,91 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
 
 
 </style>
-  <body itemscope itemtype="https://schema.org.cn/WebPage">
+  <body class="comic-site comic-notebook" itemscope itemtype="https://schema.org.cn/WebPage">
     <!-- import body_begin begin-->
     <!-- import body_begin end-->
     <!-- Custom Files bodyBegin begin-->
     
     <!-- Custom Files bodyBegin end-->
-    <header itemscope itemtype="https://schema.org.cn/WPHeader" id="l_header" class="l_header auto shadow floatable blur " style='opacity: 0' >
-  <div class='container'>
-  <div id='wrapper'>
-    <div class='nav-sub'>
-      <p class="title"></p>
-      <ul class='switcher nav-list-h m-phone'>
-        <li><a id="s-comment" class="fa-solid fa-comments fa-fw" target="_self" title="comment"></a></li>
-        
-          <li><a id="s-toc" class="s-toc fa-solid fa-list fa-fw" target="_self" title="toc"></a></li>
-        
-      </ul>
-    </div>
-		<div class="nav-main">
-      
-        
-        <a class="title flat-box" target="_self" href='/'>
-          
-          
-            <i class='fa-solid fa-layer-group'></i>
-          
-          
-        </a>
-      
-
-			<div class='menu navigation'>
-				<ul class='nav-list-h m-pc'>
-          
-          
-          
-            
-            
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/" title="博客"
-                  
-                  
-                  
-                    active-action="action-home"
-                  >
-                  <i class='fa-solid fa-rss fa-fw'></i>博客
-                </a>
-                
-              </li>
-            
-          
-          
-            
-            
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/categories/" title="分类"
-                  
-                  
-                  
-                    active-action="action-categories"
-                  >
-                  <i class='fa-solid fa-folder-open fa-fw'></i>分类
-                </a>
-                
-              </li>
-            
-          
-          
-            
-            
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/tags/" title="标签"
-                  
-                  
-                  
-                    active-action="action-tags"
-                  >
-                  <i class='fa-solid fa-tags fa-fw'></i>标签
-                </a>
-                
-              </li>
-            
-          
-          
-            
-            
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/archives/" title="归档"
-                  
-                  
-                  
-                    active-action="action-archives"
-                  >
-                  <i class='fa-solid fa-archive fa-fw'></i>归档
-                </a>
-                
-              </li>
-            
-          
-          
-            
-            
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/friends/" title="友链"
-                  
-                  
-                  
-                    active-action="action-friends"
-                  >
-                  <i class='fa-solid fa-link fa-fw'></i>友链
-                </a>
-                
-              </li>
-            
-          
-          
-            
-            
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/about/" title="关于"
-                  
-                  
-                  
-                    active-action="action-about"
-                  >
-                  <i class='fa-solid fa-info-circle fa-fw'></i>关于
-                </a>
-                
-              </li>
-            
-          
-          
-				</ul>
-			</div>
-      
-      <div class="m_search">
-        <form name="searchform" class="form u-search-form">
-          <i class="icon fa-solid fa-search fa-fw"></i>
-          <input type="text" class="input u-search-input" placeholder="Search..." />
-        </form>
-      </div>
-      
-
-			<ul class='switcher nav-list-h m-phone'>
-				
-					<li><a class="s-search fa-solid fa-search fa-fw" target="_self" title="search"></a></li>
-				
-				<li>
-          <a class="s-menu fa-solid fa-bars fa-fw" target="_self" title="menu"></a>
-          <ul class="menu-phone list-v navigation white-box">
-            
-              
-            
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/" title="博客"
-                  
-                  
-                  
-                    active-action="action-home"
-                  >
-                  <i class='fa-solid fa-rss fa-fw'></i>博客
-                </a>
-                
-              </li>
-            
-          
-            
-              
-            
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/categories/" title="分类"
-                  
-                  
-                  
-                    active-action="action-categories"
-                  >
-                  <i class='fa-solid fa-folder-open fa-fw'></i>分类
-                </a>
-                
-              </li>
-            
-          
-            
-              
-            
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/tags/" title="标签"
-                  
-                  
-                  
-                    active-action="action-tags"
-                  >
-                  <i class='fa-solid fa-tags fa-fw'></i>标签
-                </a>
-                
-              </li>
-            
-          
-            
-              
-            
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/archives/" title="归档"
-                  
-                  
-                  
-                    active-action="action-archives"
-                  >
-                  <i class='fa-solid fa-archive fa-fw'></i>归档
-                </a>
-                
-              </li>
-            
-          
-            
-              
-            
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/friends/" title="友链"
-                  
-                  
-                  
-                    active-action="action-friends"
-                  >
-                  <i class='fa-solid fa-link fa-fw'></i>友链
-                </a>
-                
-              </li>
-            
-          
-            
-              
-            
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/about/" title="关于"
-                  
-                  
-                  
-                    active-action="action-about"
-                  >
-                  <i class='fa-solid fa-info-circle fa-fw'></i>关于
-                </a>
-                
-              </li>
-            
-          
-            
-          </ul>
-        </li>
-			</ul>
-
-      <!-- Custom Files header begin -->
-      
-      <!-- Custom Files header end -->
-		</div>
-	</div>
-  </div>
-</header>
-
     <div id="l_body">
-      <div id="l_cover">
-  
-    
-      <div class="cover-wrapper  dock" id='half'>
-        
-  <div class='cover-bg lazyload placeholder' data-bg=""></div>
-
-<div class='cover-body'>
-  <div class='top'>
-    
-    
-      <p class="title">蓝色记事本</p>
-    
-    
-  </div>
-  <div class='bottom'>
-    <div class='menu navigation'>
-      <div class='list-h'>
-        
-          
-            <a href="/v4/getting-started/"
-              
-              
-              active-action="action-v4getting-started">
-              <img src='https://unpkg.com/volantis-static@0.0.1660614606622/media/twemoji/assets/svg/1f5c3.svg'><p>文档</p>
-            </a>
-          
-            <a href="/faqs/"
-              
-              
-              active-action="action-faqs">
-              <img src='https://unpkg.com/volantis-static@0.0.1660614606622/media/twemoji/assets/svg/1f516.svg'><p>帮助</p>
-            </a>
-          
-            <a href="/contributors/"
-              
-              
-              active-action="action-contributors">
-              <img src='https://unpkg.com/volantis-static@0.0.1660614606622/media/twemoji/assets/svg/1f389.svg'><p>社区</p>
-            </a>
-          
-            <a href="/archives/"
-              
-              
-              active-action="action-archives">
-              <img src='https://unpkg.com/volantis-static@0.0.1660614606622/media/twemoji/assets/svg/1f4f0.svg'><p>博客</p>
-            </a>
-          
-            <a target="_blank" rel="noopener" href="https://github.com/volantis-x/hexo-theme-volantis/"
-              
-              
-              active-action="action-https:githubcomvolantis-xhexo-theme-volantis">
-              <img src='https://unpkg.com/volantis-static@0.0.1660614606622/media/twemoji/assets/svg/1f9ec.svg'><p>源码</p>
-            </a>
-          
-        
-      </div>
-    </div>
-  </div>
-</div>
-
-      </div>
-    
-  
-</div>
-
-      <div id="safearea">
-        <div class="body-wrapper">
-          
-<div id="l_main" class=''>
-	
-		
-  <section class="post-list">
-    
-      
-        
-          
-        
-          
-        
-          
-        
-          
-        
-      
-    
-    
-      
-        
-          <div class='post-wrapper'>
-            <div class="post post-v3 white-box reveal shadow floatable blur"  itemscope itemtype="https://schema.org.cn/Article" >
-  <link itemprop="mainEntityOfPage" href="http://qiyue13.github.io/2025/08/27/海的遐思/">
-  <span hidden itemprop="publisher" itemscope itemtype="https://schema.org.cn/Organization">
-    <meta itemprop="name" content="蓝色的潟湖">
-  </span>
-  <span hidden itemprop="post" itemscope itemtype="https://schema.org.cn/Post">
-    <meta itemprop="name" content="蓝色的潟湖">
-    <meta itemprop="description" content="生活记事本">
-  </span>
-  
-  
-  
-    <span hidden>
-      <meta itemprop="image" content="https://unpkg.com/volantis-static@0.0.1660614606622/media/org.volantis/blog/favicon/android-chrome-192x192.png">
-    </span>
-  
-  
-    
-    <h2 class="article-title"  itemprop="name headline">
-      <a href="/2025/08/27/%E6%B5%B7%E7%9A%84%E9%81%90%E6%80%9D/"  itemprop="url">
-        海的遐思
-      </a>
-    </h2>
-  
-  <div class='md article-desc' itemprop="articleBody">
-    
-      
-        人站在海边，就站在了时间的对面。
-浪一层层地推过来，不急不缓，带着亘古的节奏。它漫过沙滩，抹平所有脚印，仿佛在说：你留下的，终将归于无。而那深不可测的蓝，一直延伸到天际线，把整个天空都揽进怀里——于是海天一色，混沌初开。
-咸腥的海风里，藏着生命的密码。科学家说，人类血管里流淌的，是浓缩的海水。我们的眼泪是咸的，汗水是咸的，这是海洋在我们身体里留下的印记。所以每当面对大海，总有一种莫名的乡愁涌...
-      
-    
-  </div>
-  
-    <div class='meta-v3' line_style='solid'>
-      <div>
-        
-          
-          <a class='avatar' href='/'><img src='/img/Ellie.jpg'></a>
-          <span hidden itemprop="author" itemscope itemtype="https://schema.org.cn/Person">
-            <meta itemprop="image" content="/img/Ellie.jpg">
-            <meta itemprop="name" content="Blue Lagoon">
-            <meta itemprop="url" content="/">
-          </span>
-        
-        <time itemprop="dateCreated datePublished" datetime="2025-08-27T00:00:00+08:00">2025-08-27</time>
-        
-          <span class="dot"></span>
-          <a class="category-link" href="/categories/%E5%8D%9A%E5%AE%A2/">博客</a>
-          
-            <span hidden itemprop="about" itemscope itemtype="https://schema.org.cn/Thing">
-              <a href="/categories/%E5%8D%9A%E5%AE%A2/" itemprop="url"><span itemprop="name">博客</span></a>
-            </span>
-          
-        
-      </div>
-      
-        <div>
-          <a class='readmore' href='/2025/08/27/%E6%B5%B7%E7%9A%84%E9%81%90%E6%80%9D/' itemprop="url">
-            阅读全文
-          </a>
-        </div>
-      
-    </div>
-  
-
-</div>
-
+      <div class="archive-sheet">
+        <header id="l_header" itemscope itemtype="https://schema.org.cn/WPHeader">
+          <div id="wrapper">
+            <a class="archive-brand" href="/">蓝色潟湖</a>
+            <nav class="archive-links" aria-label="站点导航">
+              <a href="/archives/" aria-current="page">蓝色记事本</a>
+              <a href="/categories/">分类</a>
+              <a href="/tags/">标签</a>
+              <a href="/projects/">项目</a>
+              <a href="/about/">关于</a>
+            </nav>
+            <div class="m_search">
+              <form name="searchform" class="u-search-form" role="search" action="/archives/">
+                <label class="archive-search">
+                  <span class="archive-search-mark" aria-hidden="true"></span>
+                  <input type="search" name="s" class="input u-search-input" aria-label="搜索文章" placeholder="搜索文章" autocomplete="off">
+                </label>
+              </form>
+            </div>
           </div>
-        
-      
-        
-          <div class='post-wrapper'>
-            <div class="post post-v3 white-box reveal shadow floatable blur"  itemscope itemtype="https://schema.org.cn/Article" >
-  <link itemprop="mainEntityOfPage" href="http://qiyue13.github.io/2025/08/22/雪与循环/">
-  <span hidden itemprop="publisher" itemscope itemtype="https://schema.org.cn/Organization">
-    <meta itemprop="name" content="蓝色的潟湖">
-  </span>
-  <span hidden itemprop="post" itemscope itemtype="https://schema.org.cn/Post">
-    <meta itemprop="name" content="蓝色的潟湖">
-    <meta itemprop="description" content="生活记事本">
-  </span>
-  
-  
-  
-    <span hidden>
-      <meta itemprop="image" content="https://unpkg.com/volantis-static@0.0.1660614606622/media/org.volantis/blog/favicon/android-chrome-192x192.png">
-    </span>
-  
-  
-    
-    <h2 class="article-title"  itemprop="name headline">
-      <a href="/2025/08/22/%E9%9B%AA%E4%B8%8E%E5%BE%AA%E7%8E%AF/"  itemprop="url">
-        雪落我肩
-      </a>
-    </h2>
-  
-  <div class='md article-desc' itemprop="articleBody">
-    
-      
-        雪落我肩复仇是杯苦酒，我见人饮过，自己亦尝过。总想起那日雪地木屋，我站在窗外，看乔尔倒在血泊中。雪白得刺眼，偏偏要衬那暗红的血，那红色便永远烙在我眼底，再擦不去了。
-他死了。我认识的乔尔，是能在感染者群中杀出重围的汉子，却这般倒下。死得突然，甚至潦草。我握着手柄的手指发凉，仿佛自己也站在那木屋里，雪从敞开的门灌进来，冷得人齿关打颤。
-复仇链就此转动，而我被卷了进去。艾莉眼中燃着火，我亦然，那...
-      
-    
-  </div>
-  
-    <div class='meta-v3' line_style='solid'>
-      <div>
-        
-          
-          <a class='avatar' href='/'><img src='/img/Ellie.jpg'></a>
-          <span hidden itemprop="author" itemscope itemtype="https://schema.org.cn/Person">
-            <meta itemprop="image" content="/img/Ellie.jpg">
-            <meta itemprop="name" content="Blue Lagoon">
-            <meta itemprop="url" content="/">
-          </span>
-        
-        <time itemprop="dateCreated datePublished" datetime="2025-08-22T00:00:00+08:00">2025-08-22</time>
-        
-          <span class="dot"></span>
-          <a class="category-link" href="/categories/%E5%8D%9A%E5%AE%A2/">博客</a>
-          
-            <span hidden itemprop="about" itemscope itemtype="https://schema.org.cn/Thing">
-              <a href="/categories/%E5%8D%9A%E5%AE%A2/" itemprop="url"><span itemprop="name">博客</span></a>
-            </span>
-          
-        
-      </div>
-      
-        <div>
-          <a class='readmore' href='/2025/08/22/%E9%9B%AA%E4%B8%8E%E5%BE%AA%E7%8E%AF/' itemprop="url">
-            阅读全文
-          </a>
+        </header>
+
+        <div id="l_cover" class="archive-title">
+          <h1>2025 年 8 月</h1>
+          <p>蓝色记事本 · 归档</p>
         </div>
-      
-    </div>
-  
 
-</div>
-
+        <div id="safearea">
+          <div class="archive-content">
+            <main id="l_main" aria-label="文章归档">
+              <section class="archive-ink-panel" aria-labelledby="archive-year-2025">
+                <h2 class="archive-year-label" id="archive-year-2025">2025</h2>
+                <a class="archive-entry" href="/2025/08/27/%E6%B5%B7%E7%9A%84%E9%81%90%E6%80%9D/">
+                  <time datetime="2025-08-27">08 · 27</time><span>海的遐思</span>
+                </a>
+                <a class="archive-entry" href="/2025/08/22/%E9%9B%AA%E4%B8%8E%E5%BE%AA%E7%8E%AF/">
+                  <time datetime="2025-08-22">08 · 22</time><span>雪落我肩</span>
+                </a>
+                <a class="archive-entry" href="/2025/08/21/%E9%A6%96%E7%AF%87%E6%96%87%E7%AB%A0/">
+                  <time datetime="2025-08-21">08 · 21</time><span>Hello World！</span>
+                </a>
+                <a class="archive-entry" href="/2025/08/20/hello-world/">
+                  <time datetime="2025-08-20">08 · 20</time><span>Hello World</span>
+                </a>
+              </section>
+            </main>
+            <aside id="l_side" class="archive-margin" aria-label="关于和文章索引">
+              <section class="archive-ink-panel" aria-labelledby="archive-author">
+                <h2 id="archive-author"><a href="/about/">蓝色潟湖</a></h2>
+                <p class="archive-author-note">我让自己登基，做风的君王。</p>
+                <img class="archive-cat" src="/assets/notebook-cat.jpg" width="320" height="156" alt="">
+              </section>
+              <section class="archive-ink-panel" aria-labelledby="archive-category">
+                <h2 id="archive-category"><a href="/categories/">分类</a></h2>
+                <nav class="archive-index-links" aria-label="文章分类">
+                  <a href="/categories/%E5%8D%9A%E5%AE%A2/">博客（4）</a>
+                </nav>
+                <h2 class="archive-index-tags"><a href="/tags/">标签</a></h2>
+                <nav class="archive-index-links" aria-label="文章标签">
+                  <a href="/tags/%E9%9A%8F%E7%AC%94/">随笔</a>
+                  <a href="/tags/%E6%80%9D%E8%80%83/">思考</a>
+                  <a href="/tags/%E6%B8%B8%E6%88%8F/">游戏</a>
+                  <a href="/tags/%E6%8A%80%E6%9C%AF/">技术</a>
+                  <a href="/tags/Hexo/">Hexo</a>
+                  <a href="/tags/TLOU2/">TLOU2</a>
+                </nav>
+              </section>
+            </aside>
           </div>
-        
-      
-        
-          <div class='post-wrapper'>
-            <div class="post post-v3 white-box reveal shadow floatable blur"  itemscope itemtype="https://schema.org.cn/Article" >
-  <link itemprop="mainEntityOfPage" href="http://qiyue13.github.io/2025/08/21/首篇文章/">
-  <span hidden itemprop="publisher" itemscope itemtype="https://schema.org.cn/Organization">
-    <meta itemprop="name" content="蓝色的潟湖">
-  </span>
-  <span hidden itemprop="post" itemscope itemtype="https://schema.org.cn/Post">
-    <meta itemprop="name" content="蓝色的潟湖">
-    <meta itemprop="description" content="生活记事本">
-  </span>
-  
-  
-  
-    <span hidden>
-      <meta itemprop="image" content="https://unpkg.com/volantis-static@0.0.1660614606622/media/org.volantis/blog/favicon/android-chrome-192x192.png">
-    </span>
-  
-  
-    
-    <h2 class="article-title"  itemprop="name headline">
-      <a href="/2025/08/21/%E9%A6%96%E7%AF%87%E6%96%87%E7%AB%A0/"  itemprop="url">
-        Hello World！
-      </a>
-    </h2>
-  
-  <div class='md article-desc' itemprop="articleBody">
-    
-      
-        这个暑假，我迈出了舒适圈的第一步。
-个人博客作为一名技术小白，我决定完全靠自学搭建一个个人博客——不只是想要一个站点，更是想试一试，光靠自己在网上找路，能走多远。
-契机契机源于一次实习。刚读完大一的我，被父亲安排进企业体验。象牙塔与职场之间的落差，几乎是迎面一拳：学校里的知识突然被拉进现实场景，我才发现自己连从何入手都需要重新学起。
-记得那是一个闷热的下午，我坐在办公室，望着屏幕上密密麻麻的...
-      
-    
-  </div>
-  
-    <div class='meta-v3' line_style='solid'>
-      <div>
-        
-          
-          <a class='avatar' href='/'><img src='/img/Ellie.jpg'></a>
-          <span hidden itemprop="author" itemscope itemtype="https://schema.org.cn/Person">
-            <meta itemprop="image" content="/img/Ellie.jpg">
-            <meta itemprop="name" content="Blue Lagoon">
-            <meta itemprop="url" content="/">
-          </span>
-        
-        <time itemprop="dateCreated datePublished" datetime="2025-08-21T00:00:00+08:00">2025-08-21</time>
-        
-          <span class="dot"></span>
-          <a class="category-link" href="/categories/%E5%8D%9A%E5%AE%A2/">博客</a>
-          
-            <span hidden itemprop="about" itemscope itemtype="https://schema.org.cn/Thing">
-              <a href="/categories/%E5%8D%9A%E5%AE%A2/" itemprop="url"><span itemprop="name">博客</span></a>
-            </span>
-          
-        
+        </div>
+
+        <footer class="archive-sheet-footer" itemscope itemtype="https://schema.org.cn/WPFooter">
+          <a href="/atom.xml">订阅 RSS</a>
+          <span>博客内容遵循 <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans">CC BY-NC-SA 4.0</a></span>
+          <span>使用 <a target="_blank" rel="noopener" href="https://github.com/volantis-x/hexo-theme-volantis/#6.0.0-alpha.1">Volantis</a> 主题</span>
+        </footer>
       </div>
-      
-        <div>
-          <a class='readmore' href='/2025/08/21/%E9%A6%96%E7%AF%87%E6%96%87%E7%AB%A0/' itemprop="url">
-            阅读全文
-          </a>
-        </div>
-      
-    </div>
-  
-
-</div>
-
-          </div>
-        
-      
-        
-          <div class='post-wrapper'>
-            <div class="post post-v3 white-box reveal shadow floatable blur"  itemscope itemtype="https://schema.org.cn/Article" >
-  <link itemprop="mainEntityOfPage" href="http://qiyue13.github.io/2025/08/20/hello-world/">
-  <span hidden itemprop="publisher" itemscope itemtype="https://schema.org.cn/Organization">
-    <meta itemprop="name" content="蓝色的潟湖">
-  </span>
-  <span hidden itemprop="post" itemscope itemtype="https://schema.org.cn/Post">
-    <meta itemprop="name" content="蓝色的潟湖">
-    <meta itemprop="description" content="生活记事本">
-  </span>
-  
-  
-  
-    <span hidden>
-      <meta itemprop="image" content="https://unpkg.com/volantis-static@0.0.1660614606622/media/org.volantis/blog/favicon/android-chrome-192x192.png">
-    </span>
-  
-  
-    
-    <h2 class="article-title"  itemprop="name headline">
-      <a href="/2025/08/20/hello-world/"  itemprop="url">
-        Hello World
-      </a>
-    </h2>
-  
-  <div class='md article-desc' itemprop="articleBody">
-    
-      
-        Welcome to Hexo! This is your very first post. Check documentation for more info. If you get any problems when using Hexo, you can find the answer in troubleshooting or you can ask me on GitHub.
-Qu...
-      
-    
-  </div>
-  
-    <div class='meta-v3' line_style='solid'>
-      <div>
-        
-          
-          <a class='avatar' href='/'><img src='/img/Ellie.jpg'></a>
-          <span hidden itemprop="author" itemscope itemtype="https://schema.org.cn/Person">
-            <meta itemprop="image" content="/img/Ellie.jpg">
-            <meta itemprop="name" content="Blue Lagoon">
-            <meta itemprop="url" content="/">
-          </span>
-        
-        <time itemprop="dateCreated datePublished" datetime="2025-08-20T19:44:08+08:00">2025-08-20</time>
-        
-      </div>
-      
-        <div>
-          <a class='readmore' href='/2025/08/20/hello-world/' itemprop="url">
-            阅读全文
-          </a>
-        </div>
-      
-    </div>
-  
-
-</div>
-
-          </div>
-        
-      
-    
-  </section>
-  
-    
-  
-
-
-	
-</div>
-<aside id='l_side' itemscope itemtype="https://schema.org.cn/WPSideBar">
-  
-
-  
-    
-    
-      
-<section class="widget blogger desktop mobile ">
-  <div class='content'>
-    
-      
-        <a class='avatar flat-box rectangle' href='/about/'>
-          <img no-lazy src='/img/Ellie.jpg'/>
-        </a>
-      
-    
-    
-      <div class='text'>
-        
-          <h2>蓝色潟湖</h2>
-        
-        
-          <p>我让自己登基，做风的君王。</p>
-
-        
-        
-      </div>
-    
-    
-      <div class="social-wrapper">
-        
-          
-            <a href="/atom.xml"
-              class="social fa-solid fa-rss flat-btn"
-              target="_blank"
-              rel="external nofollow noopener noreferrer">
-              
-            </a>
-          
-        
-          
-            <a href="mailto:me@xxx.com"
-              class="social fa-solid fa-envelope flat-btn"
-              target="_blank"
-              rel="external nofollow noopener noreferrer">
-              
-            </a>
-          
-        
-          
-            <a href="https://github.com/volantis-x/"
-              class="social fab fa-github flat-btn"
-              target="_blank"
-              rel="external nofollow noopener noreferrer">
-              
-            </a>
-          
-        
-          
-            <a href="/"
-              class="social fa-solid fa-headphones-alt flat-btn"
-              target="_blank"
-              rel="external nofollow noopener noreferrer">
-              
-            </a>
-          
-        
-      </div>
-    
-  </div>
-</section>
-
-    
-  
-
-  
-    
-    
-      
-  
-  <section class="widget category desktop">
-    
-  <header>
-    
-      <a href='/blog/categories/'><i class="fa-solid fa-folder-open fa-fw" aria-hidden="true"></i><span class='name'>文章分类</span></a>
-    
-  </header>
-
-
-    <div class='content'>
-      <ul class="entry navigation">
-        
-          <li><a class="flat-box"
-            title="/categories/%E5%8D%9A%E5%AE%A2/" href="/categories/%E5%8D%9A%E5%AE%A2/"
-            active-action="action-categoriesE58D9AE5AEA2"
-            ><div class='name'>博客</div><div class='badge'>(4)</div></a></li>
-        
-      </ul>
-    </div>
-  </section>
-
-
-    
-  
-
-  
-    
-    
-      
-  
-  <section class="widget tagcloud desktop mobile">
-    
-  <header>
-    
-      <a href='/blog/tags/'><i class="fa-solid fa-tags fa-fw" aria-hidden="true"></i><span class='name'>热门标签</span></a>
-    
-  </header>
-
-
-    <div class='content'>
-      <a href="/tags/Hexo/" style="font-size: 14px; color: #999">Hexo</a> <a href="/tags/TLOU2/" style="font-size: 14px; color: #999">TLOU2</a> <a href="/tags/%E6%80%9D%E8%80%83/" style="font-size: 14px; color: #999">思考</a> <a href="/tags/%E6%8A%80%E6%9C%AF/" style="font-size: 14px; color: #999">技术</a> <a href="/tags/%E6%B8%B8%E6%88%8F/" style="font-size: 14px; color: #999">游戏</a> <a href="/tags/%E9%9A%8F%E7%AC%94/" style="font-size: 24px; color: #555">随笔</a>
-    </div>
-  </section>
-
-
-    
-  
-
-  
-
-
-<div class="widget-sticky">
-
-</div>
-
-  <!-- Custom Files side begin -->
-  
-  <!-- Custom Files side end -->
-</aside>
-
-
-        </div>
-        
-  
-  <footer class="footer clearfix"  itemscope itemtype="https://schema.org.cn/WPFooter">
-    <br><br>
-    
-      
-        <div class="aplayer-container">
-          
-
-
-        </div>
-      
-    
-      
-        <br>
-        <div class="social-wrapper" itemprop="about" itemscope itemtype="https://schema.org.cn/Thing">
-          
-            
-          
-            
-          
-            
-          
-        </div>
-      
-    
-      
-        <div><p>博客内容遵循 <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans">署名-非商业性使用-相同方式共享 4.0 国际 (CC BY-NC-SA 4.0) 协议</a></p>
-</div>
-      
-    
-      
-        本站使用
-        <a href="https://github.com/volantis-x/hexo-theme-volantis/#6.0.0-alpha.1" target="_blank" class="codename">Volantis</a>
-        作为主题
-      
-    
-      
-        <div class='copyright'>
-        <p><a href="/">Copyright © since 2017 XXX</a></p>
-
-        </div>
-      
-    
-    <!-- Custom Files footer begin-->
-    
-    <!-- Custom Files footer end-->
-  </footer>
-
-
-        <a id="s-top" class="fa-solid fa-arrow-up fa-fw" title="top"></a>
-      </div>
+      <a id="s-top" class="fa-solid fa-arrow-up fa-fw" title="返回页首" aria-label="返回页首"></a>
     </div>
     <div>
       <script>
@@ -3898,7 +3137,7 @@ window.matchMedia('(prefers-color-scheme: light)').addListener(darkModelListener
     
         
     
-    return volantis.js("/js/search/hexo.js");
+    return volantis.js("/js/search/hexo.js?v=3");
   }
 
   function loadSearchService() {
@@ -4166,8 +3405,6 @@ window.matchMedia('(prefers-color-scheme: light)').addListener(darkModelListener
     
     <!-- Custom Files bodyEnd end-->
      <!-- 雪花特效 -->
-<script type="text/javascript" src="\js\snow.js"></script>
-    <!-- 页面点击小红心 -->
-    <script type="text/javascript" src="/js/love.js"></script>
+
   </body>
 </html>

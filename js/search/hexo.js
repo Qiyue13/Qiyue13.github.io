@@ -1,17 +1,23 @@
 let SearchService = (() => {
+  const config = typeof volantis === "undefined" ? undefined : volantis.GLOBAL_CONFIG;
+  const dataPath = config?.search?.dataPath ?? "/content.json";
+  const emptyTemplate = config?.languages?.search?.hits_empty ?? '没有找到与“${query}”相关的文章。';
+  const htmlEntities = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
+  const escapeHtml = (text) => text.replace(/[&<>"']/g, (character) => htmlEntities[character]);
+  const escapePattern = (text) => text.replace(/[.*+?^$\{\}()|[\]\\]/g, "\\$&");
   const fn = {};
   fn.queryText = null;
   fn.data = null;
-  fn.template = `<div id="u-search">
+  fn.template = `<div id="u-search" style="display: none;">
   <div class="modal">
-    <header class="modal-header" class="clearfix">
+    <header class="modal-header">
       <form id="u-search-modal-form" class="u-search-form" name="uSearchModalForm">
-        <input type="text" id="u-search-modal-input" class="u-search-input" />
-        <button type="submit" id="u-search-modal-btn-submit" class="u-search-btn-submit">
+        <input type="text" id="u-search-modal-input" class="u-search-input" aria-label="搜索文章" />
+        <button type="submit" id="u-search-modal-btn-submit" class="u-search-btn-submit" aria-label="搜索">
           <span class="fa-solid fa-search"></span>
         </button>
       </form>
-      <a id="u-search-btn-close" class="btn-close"> <span class="fa-solid fa-times"></span> </a>
+      <button type="button" id="u-search-btn-close" class="btn-close" aria-label="关闭搜索"><span class="fa-solid fa-times"></span></button>
     </header>
     <main class="modal-body">
       <ul class="modal-results"></ul>
@@ -48,6 +54,7 @@ let SearchService = (() => {
       fn.queryText = event.target.value;
     }
 
+    fn.queryText = fn.queryText.trim();
     if (fn.queryText) {
       fn.search();
     }
@@ -64,7 +71,8 @@ let SearchService = (() => {
     results += fn.buildResultList(fn.data.pages);
     results += fn.buildResultList(fn.data.posts);
     if (results === "") {
-      results = `<div id="resule-hits-empty"><i class="fa-solid fa-box-open"></i><p>${volantis.GLOBAL_CONFIG.languages.search.hits_empty.replace(/\$\{query}/, fn.queryText)}</p></div>`
+      const emptyMessage = emptyTemplate.replace(/\$\{query}/, () => fn.queryText);
+      results = `<div id="resule-hits-empty"><i class="fa-solid fa-box-open"></i><p>${escapeHtml(emptyMessage)}</p></div>`;
     }
     document.querySelector("#u-search .modal-results").innerHTML = results;
     document.addEventListener("keydown", function f(event) {
@@ -78,7 +86,7 @@ let SearchService = (() => {
     document.querySelector("#u-search").style.display = "none";
   };
   fn.fetchData = () => {
-    return fetch(volantis.GLOBAL_CONFIG.search.dataPath)
+    return fetch(dataPath)
       .then((response) => response.text())
       .then((res) => {
         const data = JSON.parse(res);
@@ -137,18 +145,15 @@ let SearchService = (() => {
               start === 0
                 ? Math.min(200, post_content.length)
                 : Math.min(first_occur + 120, post_content.length);
-            let match_content = post_content.substring(start, end);
-            keywords.forEach(function (keyword) {
-              let regS = new RegExp(keyword, "gi");
-              match_content = match_content.replace(
-                regS,
-                "<b mark>" + keyword + "</b>"
-              );
-            });
-            post.digest = match_content + "......";
+            const match_content = post_content.substring(start, end);
+            const matches = new RegExp(`(${keywords.map(escapePattern).join("|")})`, "gi");
+            post.digest = match_content.split(matches).map((part, index) => {
+              const safePart = escapeHtml(part);
+              return index % 2 ? `<b mark>${safePart}</b>` : safePart;
+            }).join("") + "…";
           } else {
             end = Math.min(200, post_content.length);
-            post.digest = post_content.trim().substring(0, end);
+            post.digest = escapeHtml(post_content.trim().substring(0, end));
           }
         }
       });
@@ -160,8 +165,8 @@ let SearchService = (() => {
     let html = "";
     html += "<li>";
     html +=
-      "<a class='result' href='" + result + "?keyword=" + fn.queryText + "'>";
-    html += "<span class='title'>" + title + "</span>";
+      "<a class='result' href='" + escapeHtml(result) + "?keyword=" + encodeURIComponent(fn.queryText) + "'>";
+    html += "<span class='title'>" + escapeHtml(title) + "</span>";
     if (digest !== "") html += "<span class='digest'>" + digest + "</span>";
     html += "</a>";
     html += "</li>";

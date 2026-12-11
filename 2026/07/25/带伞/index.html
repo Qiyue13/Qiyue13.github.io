@@ -29,7 +29,6 @@
   <!-- Custom Files headBegin end-->
   <link rel="preload" href="/css/style.css" as="style">
   <link rel="preload" href="https://unpkg.com/volantis-static@0.0.1660614606622/media/fonts/VarelaRound/VarelaRound-Regular.ttf" as="font" type="font/ttf" crossorigin="anonymous">
-<link rel="preload" href="/fonts/LXGWWenKai-Regular.ttf" as="font" type="font/ttf" crossorigin="anonymous">
 
   <!-- feed -->
       <link rel="alternate" href="/atom.xml" title="蓝色的潟湖" type="application/atom+xml">
@@ -1834,8 +1833,10 @@ ul.list-v >li>a:hover {
 }
 
   </style>
-  <link rel="stylesheet" href="/css/style.css" media="print" onload="this.media='all';this.onload=null">
-  <noscript><link rel="stylesheet" href="/css/style.css"></noscript>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/comic.css?v=2">
+  <link rel="stylesheet" href="/css/notebook-archive.css?v=3">
+  <link rel="stylesheet" href="/css/notebook-reading.css">
     <script>
       let userColorScheme=localStorage.getItem("color-scheme")
       if(userColorScheme){
@@ -2408,286 +2409,39 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
 
 
 </style>
-  <body itemscope itemtype="https://schema.org.cn/WebPage">
+  <body class="comic-site comic-notebook comic-reading" itemscope itemtype="https://schema.org.cn/WebPage">
     <!-- import body_begin begin-->
     <!-- import body_begin end-->
     <!-- Custom Files bodyBegin begin-->
     
     <!-- Custom Files bodyBegin end-->
-    <header itemscope itemtype="https://schema.org.cn/WPHeader" id="l_header" class="l_header auto shadow floatable blur show" style='opacity: 0' >
-  <div class='container'>
-  <div id='wrapper'>
-    <div class='nav-sub'>
-      <p class="title"></p>
-      <ul class='switcher nav-list-h m-phone'>
-        <li><a id="s-comment" class="fa-solid fa-comments fa-fw" target="_self" title="comment"></a></li>
-        
-          <li><a id="s-toc" class="s-toc fa-solid fa-list fa-fw" target="_self" title="toc"></a></li>
-        
-      </ul>
-    </div>
-		<div class="nav-main">
-      
-        
-        <a class="title flat-box" target="_self" href='/'>
-          
-          
-            <i class='fa-solid fa-layer-group'></i>
-          
-          
-        </a>
-      
-
-			<div class='menu navigation'>
-				<ul class='nav-list-h m-pc'>
-          
-          
-          
-            
-            
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/" title="博客"
-                  
-                  
-                  
-                    active-action="action-home"
-                  >
-                  <i class='fa-solid fa-rss fa-fw'></i>博客
-                </a>
-                
-              </li>
-            
-          
-          
-            
-            
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/categories/" title="分类"
-                  
-                  
-                  
-                    active-action="action-categories"
-                  >
-                  <i class='fa-solid fa-folder-open fa-fw'></i>分类
-                </a>
-                
-              </li>
-            
-          
-          
-            
-            
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/tags/" title="标签"
-                  
-                  
-                  
-                    active-action="action-tags"
-                  >
-                  <i class='fa-solid fa-tags fa-fw'></i>标签
-                </a>
-                
-              </li>
-            
-          
-          
-            
-            
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/archives/" title="归档"
-                  
-                  
-                  
-                    active-action="action-archives"
-                  >
-                  <i class='fa-solid fa-archive fa-fw'></i>归档
-                </a>
-                
-              </li>
-            
-          
-          
-            
-            
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/friends/" title="友链"
-                  
-                  
-                  
-                    active-action="action-friends"
-                  >
-                  <i class='fa-solid fa-link fa-fw'></i>友链
-                </a>
-                
-              </li>
-            
-          
-          
-            
-            
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/about/" title="关于"
-                  
-                  
-                  
-                    active-action="action-about"
-                  >
-                  <i class='fa-solid fa-info-circle fa-fw'></i>关于
-                </a>
-                
-              </li>
-            
-          
-          
-				</ul>
-			</div>
-      
-      <div class="m_search">
-        <form name="searchform" class="form u-search-form">
-          <i class="icon fa-solid fa-search fa-fw"></i>
-          <input type="text" class="input u-search-input" placeholder="Search..." />
-        </form>
-      </div>
-      
-
-			<ul class='switcher nav-list-h m-phone'>
-				
-					<li><a class="s-search fa-solid fa-search fa-fw" target="_self" title="search"></a></li>
-				
-				<li>
-          <a class="s-menu fa-solid fa-bars fa-fw" target="_self" title="menu"></a>
-          <ul class="menu-phone list-v navigation white-box">
-            
-              
-            
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/" title="博客"
-                  
-                  
-                  
-                    active-action="action-home"
-                  >
-                  <i class='fa-solid fa-rss fa-fw'></i>博客
-                </a>
-                
-              </li>
-            
-          
-            
-              
-            
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/categories/" title="分类"
-                  
-                  
-                  
-                    active-action="action-categories"
-                  >
-                  <i class='fa-solid fa-folder-open fa-fw'></i>分类
-                </a>
-                
-              </li>
-            
-          
-            
-              
-            
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/tags/" title="标签"
-                  
-                  
-                  
-                    active-action="action-tags"
-                  >
-                  <i class='fa-solid fa-tags fa-fw'></i>标签
-                </a>
-                
-              </li>
-            
-          
-            
-              
-            
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/archives/" title="归档"
-                  
-                  
-                  
-                    active-action="action-archives"
-                  >
-                  <i class='fa-solid fa-archive fa-fw'></i>归档
-                </a>
-                
-              </li>
-            
-          
-            
-              
-            
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/friends/" title="友链"
-                  
-                  
-                  
-                    active-action="action-friends"
-                  >
-                  <i class='fa-solid fa-link fa-fw'></i>友链
-                </a>
-                
-              </li>
-            
-          
-            
-              
-            
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/about/" title="关于"
-                  
-                  
-                  
-                    active-action="action-about"
-                  >
-                  <i class='fa-solid fa-info-circle fa-fw'></i>关于
-                </a>
-                
-              </li>
-            
-          
-            
-          </ul>
-        </li>
-			</ul>
-
-      <!-- Custom Files header begin -->
-      
-      <!-- Custom Files header end -->
-		</div>
-	</div>
-  </div>
-</header>
-
     <div id="l_body">
-      <div id="l_cover">
-  
-</div>
-
-      <div id="safearea">
-        <div class="body-wrapper">
-          
-<div id="l_main" class=''>
-  <article itemscope itemtype="https://schema.org.cn/Article" class="article post white-box reveal md shadow floatable blur article-type-post" id="post" itemscope itemprop="blogPost">
+      <div class="archive-sheet notebook-reading-sheet">
+        <header id="l_header" itemscope itemtype="https://schema.org.cn/WPHeader">
+          <div id="wrapper">
+            <a class="archive-brand" href="/">蓝色潟湖</a>
+            <nav class="archive-links" aria-label="站点导航">
+              <a href="/archives/" aria-current="location">蓝色记事本</a>
+              <a href="/categories/">分类</a>
+              <a href="/tags/">标签</a>
+              <a href="/projects/">项目</a>
+              <a href="/about/">关于</a>
+            </nav>
+            <div class="m_search">
+              <form name="searchform" class="u-search-form" role="search" action="/archives/">
+                <label class="archive-search">
+                  <span class="archive-search-mark" aria-hidden="true"></span>
+                  <input type="search" name="s" class="input u-search-input" aria-label="搜索文章" placeholder="搜索文章" autocomplete="off">
+                </label>
+              </form>
+            </div>
+          </div>
+        </header>
+        <div id="l_cover" hidden></div>
+        <div id="safearea">
+          <div class="body-wrapper">
+            <main id="l_main">
+  <article itemscope itemtype="https://schema.org.cn/Article" class="article post white-box reveal md shadow floatable blur article-type-post archive-ink-panel" id="post" itemscope itemprop="blogPost">
   <link itemprop="mainEntityOfPage" href="http://qiyue13.github.io/2026/07/25/带伞/">
   <span hidden itemprop="publisher" itemscope itemtype="https://schema.org.cn/Organization">
     <meta itemprop="name" content="蓝色的潟湖">
@@ -2761,6 +2515,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
 
           
         
+        <div class="new-meta-item"><a id="s-comment" href="#comments">评论</a></div>
         <!-- Custom Files topMeta begin-->
         
         <!-- Custom Files topMeta end-->
@@ -2771,7 +2526,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
 
   <div id="layoutHelper-page-plugins"></div>
   <div id="post-body" itemprop="articleBody">
-    <h1 id="带伞"><a href="#带伞" class="headerlink" title="带伞"></a>带伞</h1><p>上海的梅雨季，总是不讲道理。中午还是太阳，下午就能把整座学校浇透。来上海两年，我还是没学会出门带伞。</p>
+    <h1 class="comic-repeated-title" id="带伞"><a href="#带伞" class="headerlink" title="带伞"></a>带伞</h1><p>上海的梅雨季，总是不讲道理。中午还是太阳，下午就能把整座学校浇透。来上海两年，我还是没学会出门带伞。</p>
 <p>大概以后，也没什么机会学会了。</p>
 <p>第一次来上海，是小时候，世博会。</p>
 <p>记忆里只剩下一座鲜红的中国馆，一个总在挥手的海宝，还有大人牵我的手。</p>
@@ -2788,7 +2543,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
 <p>我原以为告别一座城市，应该发生在某个郑重的时刻。也许是在外滩看最后一次夜景，也许是在列车开动时，隔着车窗向后望。后来才发现，并没有。告别藏在一些很普通的事情里。</p>
 <p>最后一次刷卡走进教学楼。</p>
 <p>最后一次坐五号线回来。</p>
-<p>最后一次和朋友说：“下学期见。”</p>
+<p class="comic-dialogue">最后一次和朋友说：<span class="comic-bubble">“下学期见。”</span></p>
 <p>话说出口，才想起已经没有下学期了。</p>
 <p>前几天，我开始收拾行李。衣服一件件叠进箱子，桌上的东西越来越少，房间也慢慢变回刚搬进来时的样子。我在柜子深处翻出一把伞。买了很久，却没用过几次。我看了一会儿，还是把它塞进了行李箱。</p>
 <p>安娜堡大概也会下很多雨。</p>
@@ -2924,7 +2679,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
   
 
 
-  <article class="post white-box shadow floatable blur" id="comments">
+  <article class="post white-box shadow floatable blur archive-ink-panel" id="comments">
     <span hidden>
       <meta itemprop="discussionUrl" content="/2026/07/25/%E5%B8%A6%E4%BC%9E/index.html#comments">
     </span>
@@ -2934,108 +2689,16 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
     <div id="layoutHelper-comments"></div>
 
   </article>
-
-
-
-
-
-
-</div>
-<aside id='l_side' itemscope itemtype="https://schema.org.cn/WPSideBar">
-  
-
-  
-    
-    
-      
-    
-  
-
-
-<div class="widget-sticky">
-
-  
-  
-
-
-<section class="widget toc-wrapper desktop mobile" id="toc-div" >
-  
-  <header>
-    
-      <i class="fa-solid fa-list fa-fw" aria-hidden="true"></i><span class='name'>本文目录</span>
-    
-  </header>
-
-
-  <div class='content'>
-      <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%B8%A6%E4%BC%9E"><span class="toc-number">1.</span> <span class="toc-text">带伞</span></a></li></ol>
-  </div>
-</section>
-
-  
-
-</div>
-
-  <!-- Custom Files side begin -->
-  
-  <!-- Custom Files side end -->
-</aside>
-
-
-
+            </main>
+          </div>
         </div>
-        
-  
-  <footer class="footer clearfix"  itemscope itemtype="https://schema.org.cn/WPFooter">
-    <br><br>
-    
-      
-        <div class="aplayer-container">
-          
-
-
-        </div>
-      
-    
-      
-        <br>
-        <div class="social-wrapper" itemprop="about" itemscope itemtype="https://schema.org.cn/Thing">
-          
-            
-          
-            
-          
-            
-          
-        </div>
-      
-    
-      
-        <div><p>博客内容遵循 <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans">署名-非商业性使用-相同方式共享 4.0 国际 (CC BY-NC-SA 4.0) 协议</a></p>
-</div>
-      
-    
-      
-        本站使用
-        <a href="https://github.com/volantis-x/hexo-theme-volantis/#6.0.0-alpha.1" target="_blank" class="codename">Volantis</a>
-        作为主题
-      
-    
-      
-        <div class='copyright'>
-        <p><a href="/">Copyright © since 2017 XXX</a></p>
-
-        </div>
-      
-    
-    <!-- Custom Files footer begin-->
-    
-    <!-- Custom Files footer end-->
-  </footer>
-
-
-        <a id="s-top" class="fa-solid fa-arrow-up fa-fw" title="top"></a>
+        <footer class="archive-sheet-footer" itemscope itemtype="https://schema.org.cn/WPFooter">
+          <a href="/atom.xml">订阅 RSS</a>
+          <span>博客内容遵循 <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans">CC BY-NC-SA 4.0</a></span>
+          <span>使用 <a target="_blank" rel="noopener" href="https://github.com/volantis-x/hexo-theme-volantis/#6.0.0-alpha.1">Volantis</a> 主题</span>
+        </footer>
       </div>
+      <a id="s-top" class="fa-solid fa-arrow-up fa-fw" title="返回页首" aria-label="返回页首"></a>
     </div>
     <div>
       <script>
@@ -3068,7 +2731,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
 
 <!-- internal -->
 
-<script src="/js/app.js"></script>
+<script src="/js/app.js?v=reading"></script>
 
 
 
@@ -3683,7 +3346,7 @@ window.matchMedia('(prefers-color-scheme: light)').addListener(darkModelListener
     
         
     
-    return volantis.js("/js/search/hexo.js");
+    return volantis.js("/js/search/hexo.js?v=3");
   }
 
   function loadSearchService() {
@@ -3951,7 +3614,7 @@ window.matchMedia('(prefers-color-scheme: light)').addListener(darkModelListener
     
     <!-- Custom Files bodyEnd end-->
      <!-- 雪花特效 -->
-<script type="text/javascript" src="\js\snow.js"></script>
+
     <!-- 页面点击小红心 -->
     <script type="text/javascript" src="/js/love.js"></script>
   </body>

@@ -29,7 +29,6 @@
   <!-- Custom Files headBegin end-->
   <link rel="preload" href="/css/style.css" as="style">
   <link rel="preload" href="https://unpkg.com/volantis-static@0.0.1660614606622/media/fonts/VarelaRound/VarelaRound-Regular.ttf" as="font" type="font/ttf" crossorigin="anonymous">
-<link rel="preload" href="/fonts/LXGWWenKai-Regular.ttf" as="font" type="font/ttf" crossorigin="anonymous">
 
   <!-- feed -->
       <link rel="alternate" href="/atom.xml" title="蓝色的潟湖" type="application/atom+xml">
@@ -1833,8 +1832,8 @@ ul.list-v >li>a:hover {
 }
 
   </style>
-  <link rel="stylesheet" href="/css/style.css" media="print" onload="this.media='all';this.onload=null">
-  <noscript><link rel="stylesheet" href="/css/style.css"></noscript>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/comic.css">
     <script>
       let userColorScheme=localStorage.getItem("color-scheme")
       if(userColorScheme){
@@ -2407,7 +2406,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
 
 
 </style>
-  <body itemscope itemtype="https://schema.org.cn/WebPage">
+  <body class="comic-site" itemscope itemtype="https://schema.org.cn/WebPage">
     <!-- import body_begin begin-->
     <!-- import body_begin end-->
     <!-- Custom Files bodyBegin begin-->
@@ -2431,7 +2430,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
         <a class="title flat-box" target="_self" href='/'>
           
           
-            <i class='fa-solid fa-layer-group'></i>
+            <span class="comic-wordmark">蓝色潟湖</span>
           
           
         </a>
@@ -2446,13 +2445,13 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
             
               <li>
                 <a class="menuitem flat-box faa-parent animated-hover"
-                href="/" title="博客"
+                href="/archives/" title="蓝色记事本"
                   
                   
                   
-                    active-action="action-home"
+                    active-action="action-archives"
                   >
-                  <i class='fa-solid fa-rss fa-fw'></i>博客
+                  <i class='fa-solid fa-rss fa-fw'></i>蓝色记事本
                 </a>
                 
               </li>
@@ -2495,18 +2494,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
           
             
             
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/archives/" title="归档"
-                  
-                  
-                  
-                    active-action="action-archives"
-                  >
-                  <i class='fa-solid fa-archive fa-fw'></i>归档
-                </a>
-                
-              </li>
+
             
           
           
@@ -2514,13 +2502,13 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
             
               <li>
                 <a class="menuitem flat-box faa-parent animated-hover"
-                href="/friends/" title="友链"
+                href="/projects/" title="项目"
                   
                   
                   
-                    active-action="action-friends"
+                    active-action="action-projects"
                   >
-                  <i class='fa-solid fa-link fa-fw'></i>友链
+                  <i class='fa-solid fa-link fa-fw'></i>项目
                 </a>
                 
               </li>
@@ -2550,30 +2538,30 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
       <div class="m_search">
         <form name="searchform" class="form u-search-form">
           <i class="icon fa-solid fa-search fa-fw"></i>
-          <input type="text" class="input u-search-input" placeholder="Search..." />
+          <input type="text" class="input u-search-input" placeholder="搜索文章" />
         </form>
       </div>
       
 
 			<ul class='switcher nav-list-h m-phone'>
 				
-					<li><a class="s-search fa-solid fa-search fa-fw" target="_self" title="search"></a></li>
+					<li><a class="s-search fa-solid fa-search fa-fw" target="_self" title="搜索文章"></a></li>
 				
 				<li>
-          <a class="s-menu fa-solid fa-bars fa-fw" target="_self" title="menu"></a>
+          <a class="s-menu fa-solid fa-bars fa-fw" target="_self" title="站点菜单"></a>
           <ul class="menu-phone list-v navigation white-box">
             
               
             
               <li>
                 <a class="menuitem flat-box faa-parent animated-hover"
-                href="/" title="博客"
+                href="/archives/" title="蓝色记事本"
                   
                   
                   
-                    active-action="action-home"
+                    active-action="action-archives"
                   >
-                  <i class='fa-solid fa-rss fa-fw'></i>博客
+                  <i class='fa-solid fa-rss fa-fw'></i>蓝色记事本
                 </a>
                 
               </li>
@@ -2616,18 +2604,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
             
               
             
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/archives/" title="归档"
-                  
-                  
-                  
-                    active-action="action-archives"
-                  >
-                  <i class='fa-solid fa-archive fa-fw'></i>归档
-                </a>
-                
-              </li>
+
             
           
             
@@ -2635,13 +2612,13 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
             
               <li>
                 <a class="menuitem flat-box faa-parent animated-hover"
-                href="/friends/" title="友链"
+                href="/projects/" title="项目"
                   
                   
                   
-                    active-action="action-friends"
+                    active-action="action-projects"
                   >
-                  <i class='fa-solid fa-link fa-fw'></i>友链
+                  <i class='fa-solid fa-link fa-fw'></i>项目
                 </a>
                 
               </li>
@@ -2678,9 +2655,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
 </header>
 
     <div id="l_body">
-      <div id="l_cover">
-  
-</div>
+      <div id="l_cover"></div>
 
       <div id="safearea">
         <div class="body-wrapper">
@@ -2963,7 +2938,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
     
       
         <div class='copyright'>
-        <p><a href="/">Copyright © since 2017 XXX</a></p>
+        <p><a href="/">蓝色潟湖</a></p>
 
         </div>
       
@@ -3891,7 +3866,7 @@ window.matchMedia('(prefers-color-scheme: light)').addListener(darkModelListener
     
     <!-- Custom Files bodyEnd end-->
      <!-- 雪花特效 -->
-<script type="text/javascript" src="\js\snow.js"></script>
+
     <!-- 页面点击小红心 -->
     <script type="text/javascript" src="/js/love.js"></script>
   </body>

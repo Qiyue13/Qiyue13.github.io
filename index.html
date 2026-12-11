@@ -29,7 +29,6 @@
   <!-- Custom Files headBegin end-->
   <link rel="preload" href="/css/style.css" as="style">
   <link rel="preload" href="https://unpkg.com/volantis-static@0.0.1660614606622/media/fonts/VarelaRound/VarelaRound-Regular.ttf" as="font" type="font/ttf" crossorigin="anonymous">
-<link rel="preload" href="/fonts/LXGWWenKai-Regular.ttf" as="font" type="font/ttf" crossorigin="anonymous">
 
   <!-- feed -->
       <link rel="alternate" href="/atom.xml" title="蓝色的潟湖" type="application/atom+xml">
@@ -1831,8 +1830,8 @@ ul.list-v >li>a:hover {
 }
 
   </style>
-  <link rel="stylesheet" href="/css/style.css" media="print" onload="this.media='all';this.onload=null">
-  <noscript><link rel="stylesheet" href="/css/style.css"></noscript>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/comic.css">
     <script>
       let userColorScheme=localStorage.getItem("color-scheme")
       if(userColorScheme){
@@ -2405,12 +2404,31 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
 
 
 </style>
-  <body itemscope itemtype="https://schema.org.cn/WebPage">
+  <body class="comic-site comic-home" itemscope itemtype="https://schema.org.cn/WebPage">
     <!-- import body_begin begin-->
     <!-- import body_begin end-->
     <!-- Custom Files bodyBegin begin-->
     
     <!-- Custom Files bodyBegin end-->
+    <div id="l_body">
+      <div id="l_cover">
+        <section class="interactive-comic" aria-label="蓝色潟湖漫画封面">
+          <div class="interactive-comic__scene" data-comic-scene>
+            <img class="interactive-comic__art" src="/assets/room-comic-four-panel.png"
+                 width="1586" height="992" fetchpriority="high" draggable="false"
+                 alt="黑白四格漫画。雪夜里有人在房间按下一颗蓝紫色键帽，抬眼望向猫窝里的猫。">
+            <span class="interactive-comic__paper" aria-hidden="true"></span>
+            <canvas class="interactive-comic__frame interactive-comic__frame--key" aria-hidden="true"></canvas>
+            <canvas class="interactive-comic__frame interactive-comic__frame--ear" aria-hidden="true"></canvas>
+            <span class="interactive-comic__ink" aria-hidden="true"></span>
+            <span class="interactive-comic__sound" lang="ja" aria-hidden="true"></span>
+            <a class="interactive-comic__key" href="/archives/" aria-label="翻开蓝色记事本">
+              <span class="interactive-comic__hint" aria-hidden="true">翻开蓝色记事本</span>
+            </a>
+          </div>
+        </section>
+      </div>
+
     <header itemscope itemtype="https://schema.org.cn/WPHeader" id="l_header" class="l_header auto shadow floatable blur " style='opacity: 0' >
   <div class='container'>
   <div id='wrapper'>
@@ -2429,7 +2447,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
         <a class="title flat-box" target="_self" href='/'>
           
           
-            <i class='fa-solid fa-layer-group'></i>
+            <span class="comic-wordmark">蓝色潟湖</span>
           
           
         </a>
@@ -2444,13 +2462,13 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
             
               <li>
                 <a class="menuitem flat-box faa-parent animated-hover"
-                href="/" title="博客"
+                href="/archives/" title="蓝色记事本"
                   
                   
                   
-                    active-action="action-home"
+                    active-action="action-archives"
                   >
-                  <i class='fa-solid fa-rss fa-fw'></i>博客
+                  <i class='fa-solid fa-rss fa-fw'></i>蓝色记事本
                 </a>
                 
               </li>
@@ -2493,18 +2511,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
           
             
             
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/archives/" title="归档"
-                  
-                  
-                  
-                    active-action="action-archives"
-                  >
-                  <i class='fa-solid fa-archive fa-fw'></i>归档
-                </a>
-                
-              </li>
+
             
           
           
@@ -2512,13 +2519,13 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
             
               <li>
                 <a class="menuitem flat-box faa-parent animated-hover"
-                href="/friends/" title="友链"
+                href="/projects/" title="项目"
                   
                   
                   
-                    active-action="action-friends"
+                    active-action="action-projects"
                   >
-                  <i class='fa-solid fa-link fa-fw'></i>友链
+                  <i class='fa-solid fa-link fa-fw'></i>项目
                 </a>
                 
               </li>
@@ -2548,30 +2555,30 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
       <div class="m_search">
         <form name="searchform" class="form u-search-form">
           <i class="icon fa-solid fa-search fa-fw"></i>
-          <input type="text" class="input u-search-input" placeholder="Search..." />
+          <input type="text" class="input u-search-input" placeholder="搜索文章" />
         </form>
       </div>
       
 
 			<ul class='switcher nav-list-h m-phone'>
 				
-					<li><a class="s-search fa-solid fa-search fa-fw" target="_self" title="search"></a></li>
+					<li><a class="s-search fa-solid fa-search fa-fw" target="_self" title="搜索文章"></a></li>
 				
 				<li>
-          <a class="s-menu fa-solid fa-bars fa-fw" target="_self" title="menu"></a>
+          <a class="s-menu fa-solid fa-bars fa-fw" target="_self" title="站点菜单"></a>
           <ul class="menu-phone list-v navigation white-box">
             
               
             
               <li>
                 <a class="menuitem flat-box faa-parent animated-hover"
-                href="/" title="博客"
+                href="/archives/" title="蓝色记事本"
                   
                   
                   
-                    active-action="action-home"
+                    active-action="action-archives"
                   >
-                  <i class='fa-solid fa-rss fa-fw'></i>博客
+                  <i class='fa-solid fa-rss fa-fw'></i>蓝色记事本
                 </a>
                 
               </li>
@@ -2614,18 +2621,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
             
               
             
-              <li>
-                <a class="menuitem flat-box faa-parent animated-hover"
-                href="/archives/" title="归档"
-                  
-                  
-                  
-                    active-action="action-archives"
-                  >
-                  <i class='fa-solid fa-archive fa-fw'></i>归档
-                </a>
-                
-              </li>
+
             
           
             
@@ -2633,13 +2629,13 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
             
               <li>
                 <a class="menuitem flat-box faa-parent animated-hover"
-                href="/friends/" title="友链"
+                href="/projects/" title="项目"
                   
                   
                   
-                    active-action="action-friends"
+                    active-action="action-projects"
                   >
-                  <i class='fa-solid fa-link fa-fw'></i>友链
+                  <i class='fa-solid fa-link fa-fw'></i>项目
                 </a>
                 
               </li>
@@ -2674,74 +2670,6 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
 	</div>
   </div>
 </header>
-
-    <div id="l_body">
-      <div id="l_cover">
-  
-    
-      <div class="cover-wrapper  dock" id='full'>
-        
-  <div class='cover-bg lazyload placeholder' data-bg=""></div>
-
-<div class='cover-body'>
-  <div class='top'>
-    
-    
-      <p class="title">蓝色记事本</p>
-    
-    
-  </div>
-  <div class='bottom'>
-    <div class='menu navigation'>
-      <div class='list-h'>
-        
-          
-            <a href="/v4/getting-started/"
-              
-              
-              active-action="action-v4getting-started">
-              <img src='https://unpkg.com/volantis-static@0.0.1660614606622/media/twemoji/assets/svg/1f5c3.svg'><p>文档</p>
-            </a>
-          
-            <a href="/faqs/"
-              
-              
-              active-action="action-faqs">
-              <img src='https://unpkg.com/volantis-static@0.0.1660614606622/media/twemoji/assets/svg/1f516.svg'><p>帮助</p>
-            </a>
-          
-            <a href="/contributors/"
-              
-              
-              active-action="action-contributors">
-              <img src='https://unpkg.com/volantis-static@0.0.1660614606622/media/twemoji/assets/svg/1f389.svg'><p>社区</p>
-            </a>
-          
-            <a href="/archives/"
-              
-              
-              active-action="action-archives">
-              <img src='https://unpkg.com/volantis-static@0.0.1660614606622/media/twemoji/assets/svg/1f4f0.svg'><p>博客</p>
-            </a>
-          
-            <a target="_blank" rel="noopener" href="https://github.com/volantis-x/hexo-theme-volantis/"
-              
-              
-              active-action="action-https:githubcomvolantis-xhexo-theme-volantis">
-              <img src='https://unpkg.com/volantis-static@0.0.1660614606622/media/twemoji/assets/svg/1f9ec.svg'><p>源码</p>
-            </a>
-          
-        
-      </div>
-    </div>
-  </div>
-</div>
-
-        <div id="scroll-down"><i class="fa fa-chevron-down scroll-down-effects"></i></div>
-      </div>
-    
-  
-</div>
 
       <div id="safearea">
         <div class="body-wrapper">
@@ -3160,7 +3088,7 @@ Qu...
           <h2>蓝色潟湖</h2>
         
         
-          <p>我让自己登基，做风的君王。</p>
+          <p class="comic-bubble">我让自己登基，做风的君王。</p>
 
         
         
@@ -3222,7 +3150,7 @@ Qu...
     
   <header>
     
-      <a href='/blog/categories/'><i class="fa-solid fa-folder-open fa-fw" aria-hidden="true"></i><span class='name'>文章分类</span></a>
+      <a href='/categories/'><i class="fa-solid fa-folder-open fa-fw" aria-hidden="true"></i><span class='name'>文章分类</span></a>
     
   </header>
 
@@ -3252,7 +3180,7 @@ Qu...
     
   <header>
     
-      <a href='/blog/tags/'><i class="fa-solid fa-tags fa-fw" aria-hidden="true"></i><span class='name'>热门标签</span></a>
+      <a href='/tags/'><i class="fa-solid fa-tags fa-fw" aria-hidden="true"></i><span class='name'>热门标签</span></a>
     
   </header>
 
@@ -3320,7 +3248,7 @@ Qu...
     
       
         <div class='copyright'>
-        <p><a href="/">Copyright © since 2017 XXX</a></p>
+        <p><a href="/">蓝色潟湖</a></p>
 
         </div>
       
@@ -4248,8 +4176,7 @@ window.matchMedia('(prefers-color-scheme: light)').addListener(darkModelListener
     
     <!-- Custom Files bodyEnd end-->
      <!-- 雪花特效 -->
-<script type="text/javascript" src="\js\snow.js"></script>
-    <!-- 页面点击小红心 -->
-    <script type="text/javascript" src="/js/love.js"></script>
+
+    <script src="/js/comic-cover.js" defer></script>
   </body>
 </html>

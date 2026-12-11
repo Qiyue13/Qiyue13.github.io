@@ -333,7 +333,7 @@ RightMenus.fun = (() => {
    */
   fn.contextmenu = () => {
     window.document.oncontextmenu = (event) => {
-      if (event.ctrlKey || document.body.offsetWidth <= 500) {
+      if (event.target.closest?.('[data-comic-scene]') || event.ctrlKey || document.body.offsetWidth <= 500) {
         fn.hideMenu();
         return true;
       }

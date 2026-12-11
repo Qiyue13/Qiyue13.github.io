@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC&display=swap');
+
+.comic-reading {
+  --notebook-serif: 'Noto Serif SC', 'Songti SC', 'Noto Serif CJK SC', SimSun, serif;
+}
+
+.notebook-reading-sheet {
+  box-sizing: border-box;
+  max-width: 51rem;
+}
+
+.comic-reading #safearea { margin-top: clamp(.8rem, 2.8vw, 1.55rem); }
+.comic-reading #safearea .body-wrapper { display: block; }
+.comic-reading #l_main { max-width: none; }
+
+.comic-reading #l_main .archive-ink-panel {
+  margin: 0;
+  padding: clamp(.85rem, 4.1vw, 2.75rem);
+  border-width: 1.7px 1.3px 1.55px 1.8px;
+  border-radius: 4px 2px 3px 2px / 2px 3px 1px 3px;
+  background: transparent !important;
+  box-shadow: none;
+}
+
+.comic-reading #l_main #comments { padding-block: 1rem; }
+
+.comic-reading #l_main .post #top.article-meta {
+  margin: 0 0 1.35rem;
+  padding: 0 0 .55rem;
+  border: 0;
+  border-bottom: 1px solid var(--archive-rule);
+  border-radius: 0 0 3% 2% / 0 0 2px 3px;
+}
+
+.comic-reading #l_main .post h1.title {
+  width: fit-content;
+  max-width: 100%;
+  padding: 0;
+  color: var(--comic-ink);
+  font: 400 clamp(2.5rem, 6.1vw, 4.55rem)/1.12 var(--archive-letter);
+  letter-spacing: .035em;
+  overflow-wrap: anywhere;
+  transform: rotate(-1.2deg);
+}
+
+.comic-reading #l_main .post h1.title::before { display: none; }
+.comic-reading #l_main .post .article-meta .new-meta-item { padding-block: .22rem; }
+
+.notebook-toc {
+  margin-block: 0 1.2rem;
+  padding-block: .15rem .45rem;
+  border-bottom: 1px solid var(--archive-rule);
+}
+.notebook-toc summary { width: fit-content; cursor: pointer; }
+.notebook-toc .notebook-toc-list { margin-block: .35rem .5rem; }
+.notebook-toc a { text-decoration: underline; text-underline-offset: .18em; }
+
+.comic-reading #post-body {
+  max-width: 38rem;
+  min-width: 0;
+  margin-inline: auto;
+  color: var(--comic-ink);
+  font: 400 clamp(1.025rem, 1.65vw, 1.125rem)/1.9 var(--notebook-serif);
+  line-break: strict;
+  overflow-wrap: break-word;
+}
+
+.comic-reading #post-body > p {
+  margin-block: 0 .88em;
+  text-align: start;
+}
+
+.comic-reading #post-body :is(h2, h3, h4, h5, h6) {
+  color: var(--comic-ink);
+  font: 400 1.4em/1.35 var(--archive-letter);
+}
+.comic-reading #post-body :is(h2, h3, h4, h5, h6)::before { display: none; }
+.comic-reading #post-body :is(ul, ol, blockquote, blockquote p) { font-size: inherit; }
+.comic-reading #post-body :is(figure, pre) { max-width: 100%; }
+.comic-reading #post-body .highlight { overflow-x: auto; }
+.comic-reading #post-body .comic-dialogue { margin-block: 1.05em 1.35em; }
+.comic-reading #post-body .comic-bubble {
+  border: 1.5px solid var(--comic-ink);
+  padding: .38em .85em;
+  font-family: var(--archive-hand);
+}
+
+.comic-reading #l_main .article .prev-next { gap: .55rem; }
+.comic-reading #l_main .article .prev-next > a {
+  min-width: 0;
+  margin: 0;
+  border: 1px solid var(--archive-rule);
+  border-radius: 3px 2px 4px 2px;
+  background: #fff8e945;
+}
+.comic-reading #l_main .article .prev-next > a:hover { background: #6c405c12; }
+.comic-reading #l_main .article .prev-next > a .title { color: var(--comic-ink); }
+.comic-reading #l_main .article .prev-next > a .content {
+  text-align: start;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+@media (max-width: 530px) {
+  .notebook-reading-sheet {
+    width: calc(100% - 1rem);
+    padding: .8rem;
+  }
+  .comic-reading #l_main .article .prev-next { flex-direction: column; }
+}
